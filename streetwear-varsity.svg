@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800" role="img" aria-label="Editorial fashion illustration of an espresso and cream wool varsity jacket over a charcoal hoodie, wide-leg black denim, and chunky trainers">
+  <defs>
+    <linearGradient id="bg-varsity" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ECE9E4" />
+      <stop offset="100%" stop-color="#DCD6CE" />
+    </linearGradient>
+  </defs>
+  <rect width="600" height="800" fill="url(#bg-varsity)" />
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#C5BEB5" stroke-width="1.5" />
+  <rect x="130" y="96" width="340" height="560" fill="#E3DFD8" />
+  <!-- Beanie & Head -->
+  <path d="M278 98 Q300 72 322 98 L322 108 L278 108 Z" fill="#2B2927" />
+  <ellipse cx="300" cy="122" rx="22" ry="24" fill="#D5B8A0" />
+  <!-- Charcoal Hoodie Base -->
+  <path d="M268 152 Q300 166 332 152 L322 330 L278 330 Z" fill="#464442" />
+  <!-- Oversized Espresso & Cream Varsity Jacket -->
+  <path d="M226 164 L276 164 L282 346 L220 346 Z" fill="#4A3228" />
+  <path d="M324 164 L374 164 L380 346 L318 346 Z" fill="#4A3228" />
+  <!-- Cream Sleeves -->
+  <path d="M226 164 L182 328 L216 336 L236 218 Z" fill="#F2ECE1" stroke="#D5CBBF" stroke-width="1.5" />
+  <path d="M374 164 L418 328 L384 336 L364 218 Z" fill="#F2ECE1" stroke="#D5CBBF" stroke-width="1.5" />
+  <!-- Ribbed Hem -->
+  <rect x="220" y="338" width="160" height="16" fill="#2B221E" />
+  <!-- Wide-Leg Washed Black Denim -->
+  <path d="M236 354 L364 354 L384 636 L314 636 L300 448 L286 636 L216 636 Z" fill="#2A2A2C" />
+  <line x1="300" y1="354" x2="300" y2="448" stroke="#1B1B1D" stroke-width="1.5" />
+  <!-- Chunky Monochrome Trainers -->
+  <path d="M222 636 L284 636 L290 676 L212 676 Z" fill="#F4F1EB" stroke="#BDB6AC" stroke-width="1.5" />
+  <path d="M316 636 L378 636 L388 676 L310 676 Z" fill="#F4F1EB" stroke="#BDB6AC" stroke-width="1.5" />
+  <text x="56" y="726" font-family="Georgia, serif" font-size="18" fill="#5C564F" letter-spacing="3">PLATE NO. 08 — STREETWEAR</text>
+  <text x="56" y="750" font-family="sans-serif" font-size="12" fill="#8C422B" letter-spacing="2">ESPRESSO VARSITY &amp; WIDE-LEG DENIM</text>
+</svg>
