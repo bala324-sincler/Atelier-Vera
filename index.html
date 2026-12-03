@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atelier Vera — Curated Fashion Inspiration &amp; Outfit Lookbook</title>
+  <meta
+    name="description"
+    content="Discover curated outfit ideas and timeless fashion inspiration across casual, formal, seasonal, and streetwear silhouettes."
+  />
+
+  <!-- Editorial Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles/main.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Site Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Atelier Vera Home">
+        <span class="brand-mark" aria-hidden="true">AV</span>
+        <span class="brand-text">
+          <span class="brand-name">Atelier Vera</span>
+          <span class="brand-tagline">Editorial Lookbook</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#categories">Styles</a></li>
+          <li><a class="nav-link" href="#lookbook">Lookbook</a></li>
+          <li><a class="nav-link" href="#seasonal-edit">Seasonal Edit</a></li>
+          <li><a class="nav-link" href="#style-guide">Wardrobe Notes</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="saved-pill"
+          id="header-saved-btn"
+          aria-label="View saved outfits"
+          aria-pressed="false"
+        >
+          <svg class="icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z" />
+          </svg>
+          <span>Saved</span>
+          <span class="saved-count" id="saved-count-badge">0</span>
+        </button>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Open navigation menu"
+        >
+          <svg class="icon icon-menu" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75">
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <line x1="3" y1="12" x2="21" y2="12" />
+            <line x1="3" y1="18" x2="21" y2="18" />
+          </svg>
+          <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-nav-drawer" hidden>
+      <nav aria-label="Mobile navigation">
+        <ul class="mobile-nav-list">
+          <li><a class="mobile-nav-link" href="#categories">Curated Styles</a></li>
+          <li><a class="mobile-nav-link" href="#lookbook">Outfit Lookbook</a></li>
+          <li><a class="mobile-nav-link" href="#seasonal-edit">Seasonal Edit</a></li>
+          <li><a class="mobile-nav-link" href="#style-guide">Wardrobe Notes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Volume 04 &bull; Curated Wardrobe Inspiration</p>
+          <h1 id="hero-heading" class="hero-title">
+            Quiet proportions, <em>considered</em> everyday dressing.
+          </h1>
+          <p class="hero-description">
+            Explore wearable outfit formulas across relaxed casual, sharp tailoring, transitional seasonal layers, and elevated streetwear—built to inspire what you reach for each morning.
+          </p>
+
+          <div class="hero-cta-group">
+            <a href="#lookbook" class="btn btn-primary">Explore the Lookbook</a>
+            <a href="#categories" class="btn btn-secondary">Browse Style Categories</a>
+          </div>
+
+          <dl class="hero-stats" aria-label="Lookbook highlights">
+            <div class="hero-stat">
+              <dt>Curated Looks</dt>
+              <dd id="stat-total-looks">8 Outfits</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>Style Pillars</dt>
+              <dd>4 Categories</dd>
+            </div>
+            <div class="hero-stat">
+              <dt>Color Story</dt>
+              <dd>Warm Neutrals &amp; Earth</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-media">
+          <div class="hero-image-frame">
+            <img
+              src="assets/images/hero-editorial.jpg"
+              alt="Model wearing an oversized camel wool coat layered over an ivory turtleneck knit and cream wide-leg trousers in a sunlit limestone courtyard"
+              width="800"
+              height="1000"
+              fetchpriority="high"
+            />
+          </div>
+          <figcaption class="hero-caption">
+            <span class="caption-label">Featured Silhouette</span>
+            <span class="caption-title">Look 00 &mdash; Architectural Camel Trench &amp; Ivory Knit</span>
+            <button type="button" class="caption-action" id="hero-inspect-btn">
+              View Outfit Breakdown &rarr;
+            </button>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Curated Style Categories -->
+    <section class="section categories-section" id="categories" aria-labelledby="categories-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Curated Categories</p>
+            <h2 id="categories-heading" class="section-title">Find your visual language</h2>
+          </div>
+          <p class="section-subtitle">
+            Select a style pillar below to filter the lookbook and discover complete outfit pairings, textures, and color stories.
+          </p>
+        </div>
+
+        <div class="category-grid" id="category-cards">
+          <!-- Populated dynamically from scripts/data.js for easy customization -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Lookbook Grid -->
+    <section class="section lookbook-section" id="lookbook" aria-labelledby="lookbook-heading">
+      <div class="container">
+        <div class="section-header lookbook-header">
+          <div>
+            <p class="eyebrow">The Lookbook</p>
+            <h2 id="lookbook-heading" class="section-title">Curated Outfit Ideas</h2>
+          </div>
+          <p class="lookbook-count" id="results-count" aria-live="polite">
+            Showing 8 curated outfits
+          </p>
+        </div>
+
+        <!-- Filter & Search Controls -->
+        <div class="filter-bar" role="region" aria-label="Filter outfits">
+          <div class="filter-pills" role="group" aria-label="Style category filter">
+            <button type="button" class="filter-pill is-active" data-category="all" aria-pressed="true">
+              All Looks
+            </button>
+            <button type="button" class="filter-pill" data-category="casual" aria-pressed="false">
+              Casual
+            </button>
+            <button type="button" class="filter-pill" data-category="formal" aria-pressed="false">
+              Formal
+            </button>
+            <button type="button" class="filter-pill" data-category="seasonal" aria-pressed="false">
+              Seasonal
+            </button>
+            <button type="button" class="filter-pill" data-category="streetwear" aria-pressed="false">
+              Streetwear
+            </button>
+            <button type="button" class="filter-pill" data-category="saved" aria-pressed="false">
+              Saved (<span id="filter-saved-count">0</span>)
+            </button>
+          </div>
+
+          <div class="filter-inputs">
+            <div class="search-field">
+              <label for="lookbook-search" class="sr-only">Search outfits by garment, fabric, or occasion</label>
+              <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75">
+                <circle cx="11" cy="11" r="8" />
+                <line x1="21" y1="21" x2="16.65" y2="16.65" />
+              </svg>
+              <input
+                type="search"
+                id="lookbook-search"
+                placeholder="Search linen, blazer, denim, evening..."
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="select-field">
+              <label for="season-select" class="sr-only">Filter by season</label>
+              <select id="season-select">
+                <option value="all">All Seasons</option>
+                <option value="Spring / Summer">Spring / Summer</option>
+                <option value="Autumn / Winter">Autumn / Winter</option>
+                <option value="Year-Round">Year-Round</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <!-- Outfit Grid -->
+        <div class="outfit-grid" id="outfit-grid">
+          <!-- Outfit cards rendered via scripts/app.js -->
+        </div>
+
+        <!-- Empty State -->
+        <div class="empty-state" id="empty-state" hidden>
+          <p class="empty-state-title">No matching outfits found</p>
+          <p class="empty-state-copy">
+            Try clearing your search term or switching back to all style categories.
+          </p>
+          <button type="button" class="btn btn-secondary" id="reset-filters-btn">
+            Reset All Filters
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Seasonal Capsule Edit -->
+    <section class="section editorial-band" id="seasonal-edit" aria-labelledby="seasonal-heading">
+      <div class="container editorial-grid">
+        <div class="editorial-copy">
+          <p class="eyebrow">Seasonal Capsule Edit</p>
+          <h2 id="seasonal-heading" class="section-title">One palette, three distinct moods</h2>
+          <p class="editorial-lead">
+            A thoughtful wardrobe works harder when pieces share an earthy tonal foundation. Switch between daily scenarios below to see how proportion and footwear shift the mood.
+          </p>
+
+          <div class="capsule-tabs" role="tablist" aria-label="Capsule styling scenarios">
+            <button
+              type="button"
+              role="tab"
+              id="tab-morning"
+              class="capsule-tab is-active"
+              aria-selected="true"
+              aria-controls="panel-capsule"
+              data-scenario="morning"
+            >
+              Morning Commute
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-gallery"
+              class="capsule-tab"
+              aria-selected="false"
+              aria-controls="panel-capsule"
+              data-scenario="gallery"
+            >
+              Weekend Errands
+            </button>
+            <button
+              type="button"
+              role="tab"
+              id="tab-evening"
+              class="capsule-tab"
+              aria-selected="false"
+              aria-controls="panel-capsule"
+              data-scenario="evening"
+            >
+              Evening Dinner
+            </button>
+          </div>
+
+          <div
+            class="capsule-panel"
+            id="panel-capsule"
+            role="tabpanel"
+            aria-labelledby="tab-morning"
+            tabindex="0"
+          >
+            <h3 class="capsule-panel-title" id="capsule-title">Structured Layering</h3>
+            <p class="capsule-panel-desc" id="capsule-desc">
+              Anchor fluid wide-leg trousers with an oversized wool overcoat and crisp turtleneck. Polished enough for studio meetings, relaxed enough for an afternoon walk.
+            </p>
+            <ul class="capsule-formula" id="capsule-formula">
+              <li><strong>Outerwear:</strong> Unstructured camel or olive wool coat</li>
+              <li><strong>Base:</strong> Fine-gauge merino knit in warm ivory</li>
+              <li><strong>Footwear:</strong> Square-toe leather boots or sleek loafers</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="editorial-visual">
+          <div class="editorial-card-stack">
+            <figure class="editorial-photo-main">
+              <img
+                id="capsule-image"
+                src="assets/images/seasonal-autumn.jpg"
+                alt="Olive wool coat layered over an oatmeal cable-knit sweater and chocolate-brown trousers"
+                width="600"
+                height="800"
+                loading="lazy"
+              />
+            </figure>
+            <div class="editorial-note-card">
+              <span class="note-label">Stylist Principle</span>
+              <p class="note-quote" id="capsule-quote">
+                “Contrast heavy matte textures like brushed wool and raw denim against fluid silk or crisp poplin.”
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wardrobe Notes / Style Guide -->
+    <section class="section style-guide-section" id="style-guide" aria-labelledby="guide-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow">Wardrobe Notes</p>
+            <h2 id="guide-heading" class="section-title">Three principles for effortless styling</h2>
+          </div>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card">
+            <span class="principle-index" aria-hidden="true">01</span>
+            <h3 class="principle-title">Balance Volume &amp; Line</h3>
+            <p class="principle-copy">
+              Pair relaxed, wide-leg silhouettes with a defined waist or cropped knitwear, or drape an oversized blazer over a fluid bias-cut dress to create visual harmony.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-index" aria-hidden="true">02</span>
+            <h3 class="principle-title">Anchor With Texture</h3>
+            <p class="principle-copy">
+              Monochrome and neutral outfits feel rich when materials vary—combine crisp cotton poplin, slubbed linen, brushed suede, and ribbed cashmere within the same palette.
+            </p>
+          </article>
+
+          <article class="principle-card">
+            <span class="principle-index" aria-hidden="true">03</span>
+            <h3 class="principle-title">Dress From the Shoe Up</h3>
+            <p class="principle-copy">
+              Footwear sets the formality of any look. Swapping suede loafers for retro trainers or pointed pumps instantly transforms the same trouser silhouette.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <span class="brand-mark" aria-hidden="true">AV</span>
+          <span class="brand-text">
+            <span class="brand-name">Atelier Vera</span>
+            <span class="brand-tagline">Editorial Lookbook</span>
+          </span>
+        </a>
+        <p class="footer-copy">
+          A curated fashion inspiration archive built with clean HTML, CSS, and vanilla JavaScript. Easily customize outfits, palettes, and categories in <code>scripts/data.js</code>.
+        </p>
+      </div>
+
+      <div class="footer-links-group">
+        <h3 class="footer-heading">Categories</h3>
+        <ul class="footer-links">
+          <li><a href="#lookbook" data-footer-cat="casual">Casual Everyday</a></li>
+          <li><a href="#lookbook" data-footer-cat="formal">Modern Formal</a></li>
+          <li><a href="#lookbook" data-footer-cat="seasonal">Seasonal Layers</a></li>
+          <li><a href="#lookbook" data-footer-cat="streetwear">Urban Streetwear</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-group">
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links">
+          <li><a href="#categories">Style Pillars</a></li>
+          <li><a href="#lookbook">All Outfits</a></li>
+          <li><a href="#seasonal-edit">Seasonal Capsule</a></li>
+          <li><a href="#style-guide">Wardrobe Notes</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="current-year">2026</span> Atelier Vera Lookbook. Sample editorial content &amp; curated styling notes.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Accessible Outfit Detail Modal -->
+  <div
+    class="modal-backdrop"
+    id="outfit-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog">
+      <button
+        type="button"
+        class="modal-close"
+        id="modal-close-btn"
+        aria-label="Close outfit details"
+      >
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+
+      <div class="modal-content-grid">
+        <div class="modal-media">
+          <img id="modal-image" src="" alt="" />
+        </div>
+
+        <div class="modal-details">
+          <div class="modal-meta-row">
+            <span class="badge" id="modal-category"></span>
+            <span class="season-tag" id="modal-season"></span>
+          </div>
+
+          <h2 id="modal-title" class="modal-title"></h2>
+          <p id="modal-description" class="modal-description"></p>
+
+          <div class="modal-section">
+            <h3 class="modal-subheading">Key Pieces</h3>
+            <ul class="piece-list" id="modal-pieces"></ul>
+          </div>
+
+          <div class="modal-section">
+            <h3 class="modal-subheading">Color Palette</h3>
+            <div class="palette-list" id="modal-palette"></div>
+          </div>
+
+          <div class="modal-tip-box">
+            <span class="note-label">Styling Note</span>
+            <p id="modal-tip"></p>
+          </div>
+
+          <div class="modal-actions">
+            <button type="button" class="btn btn-primary" id="modal-save-btn">
+              Save Look
+            </button>
+            <div class="modal-nav-arrows">
+              <button type="button" class="btn-icon" id="modal-prev-btn" aria-label="Previous outfit">
+                &larr;
+              </button>
+              <button type="button" class="btn-icon" id="modal-next-btn" aria-label="Next outfit">
+                &rarr;
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="scripts/data.js"></script>
+  <script src="scripts/app.js"></script>
+</body>
+</html>
